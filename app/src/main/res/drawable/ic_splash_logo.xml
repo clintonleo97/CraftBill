@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp"
+    android:height="288dp"
+    android:viewportWidth="288"
+    android:viewportHeight="288">
+
+    <!-- Subtle circular slate backdrop inside splash safe zone -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M144,64 A80,80 0 1,1 143.99,64 Z" />
+
+    <!-- White Invoice Sheet (centered) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M108,88 L158,88 L178,108 L178,192 C178,196.4 174.4,200 170,200 L108,200 C103.6,200 100,196.4 100,192 L100,96 C100,91.6 103.6,88 108,88 Z" />
+
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M158,88 L158,104 C158,106.2 159.8,108 162,108 L178,108 Z" />
+
+    <!-- Invoice Lines -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M114,122 L152,122 C154.2,122 156,123.8 156,126 C156,128.2 154.2,130 152,130 L114,130 C111.8,130 110,128.2 110,126 C110,123.8 111.8,122 114,122 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M114,142 L162,142 C164.2,142 166,143.8 166,146 C166,148.2 164.2,150 162,150 L114,150 C111.8,150 110,148.2 110,146 C110,143.8 111.8,142 114,142 Z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M114,160 L146,160 C148.2,160 150,161.8 150,164 C150,166.2 148.2,168 146,168 L114,168 C111.8,168 110,166.2 110,164 C110,161.8 111.8,160 114,160 Z" />
+
+    <!-- Dark Slate Checkmark Badge -->
+    <path
+        android:fillColor="#0F172A"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="3"
+        android:pathData="M174,158 A24,24 0 1,1 173.99,158 Z" />
+
+    <!-- Crisp Checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M163,182 L171,190 L186,174" />
+</vector>
